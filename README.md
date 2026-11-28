@@ -121,7 +121,7 @@ cd xctest-mobile-test
 
 **Execução pela IDE Xcode:**
 
-Também é possível executar os testes diretamente pela IDE, selecionando a classe `PersonalDataTest` ou o método `testPersonalData()` no alvo de UI Testing.
+Os testes podem ser executados diretamente pela IDE, selecionando a classe `PersonalDataTest` ou o método `testPersonalData()` no alvo de UI Testing.
 
 ## 12. Integração contínua
 
