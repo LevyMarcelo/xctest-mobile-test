@@ -119,8 +119,6 @@ cd xctest-mobile-test
 
 ## 11. Execução dos testes
 
-O projeto utiliza XCTest para organizar e executar os testes de interface no ambiente iOS.
-
 **Execução pela IDE Xcode:**
 
 Também é possível executar os testes diretamente pela IDE, selecionando a classe `PersonalDataTest` ou o método `testPersonalData()` no alvo de UI Testing.
